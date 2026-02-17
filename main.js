@@ -10,4 +10,10 @@ function getComputerChoice() {
   }
 }
 
+function getHumanChoice() {
+  const choice = prompt("Choose between rock, paper and scissors!")
+  return choice;
+}
+
 let computerChoice = getComputerChoice();
+let humanChoice = getHumanChoice();
